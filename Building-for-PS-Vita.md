@@ -17,7 +17,7 @@
 Get it's folder path, we'll need it.
 - We'll use UnityTools with this command:
 `UnityTools.exe -i <FILES_FOLDER_DIRECTORY> -o <OUTPUT_VPK_NAME> -f -u -p`
-<FILES_FOLDER_DIRECTORY> being the folder path you copied and <OUTPUT_VPK_NAME> being the name you want the VPK to be.
+<br><FILES_FOLDER_DIRECTORY> being the folder path you copied and <OUTPUT_VPK_NAME> being the name you want the VPK to be.
 This will give a VPK.
 - Open it in 7-zip as a ZIP file.
 Enter the "Media" folder.
