@@ -30,6 +30,5 @@ Create a new file called "config.user.json", "json" being the extension and fill
 ```
 - Transfer the VPK to Vita using VitaShell's USB mode.
 - Install the VPK.
-- Connect the Vita to PC using VitaShell's USB mode.
-- Rename the GTA:SA folder to "sa" and copy it to "ux0:/app/UNSA19844/Media"
-
+- Connect the Vita to PC using VitaShell's USB mode. Rename the GTA:SA folder to "sa" and copy it to "ux0:/app/UNSA19844/Media".
+<br>Note that this step needs to be done only once. Also, you can skip copying "audio" folder, which will save you 3.5 GB of space.
