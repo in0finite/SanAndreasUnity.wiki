@@ -42,10 +42,17 @@ Image file is now ready.
 
 You would probably want to add new entry to `/etc/fstab` so that image is mounted on system boot.
 
+<br>
+
+If you skipped copying audio in order to reduce image size, now you can bind original audio folder to audio folder in mounted image. This is possible because audio files are not referenced from other GTA files, and therefore, there is no mismatched case.
+
+```
+mkdir gtasafat/audio
+sudo mount -o bind "/path_to_original_gta/audio" gtasafat/audio
+```
+
 #### Using ramdisk
 
 If you have enough RAM, you can copy image file to `/dev/shm` folder, which functions as a ramdisk. This way the game will load assets faster.
-
-If you skipped copying audio in order to reduce image size, now you can just create a link in mounted image which points to original audio folder. This is possible because audio files are not referenced from other GTA files, and therefore, there is no mismatched case.
 
 <br>
