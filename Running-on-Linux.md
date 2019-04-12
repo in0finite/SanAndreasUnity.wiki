@@ -19,10 +19,6 @@ Decide how much space you need for image. If you are not using audio, then the g
 
 I won't use audio, so the image size will be 1.7 GB.
 
-
-## 
-
-
 - Create image file:
 
 `fallocate -l 1.7G gtasafat.img`
