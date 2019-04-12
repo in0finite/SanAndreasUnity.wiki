@@ -11,6 +11,7 @@ The easiest thing to do would be to copy GTA to FAT partition, if you have any. 
 
 Copy GTA installation to FAT partition.
 
+<br>
 
 ## Solution 2 - creating FAT image file, and optionally using ramdisk
 
