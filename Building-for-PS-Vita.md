@@ -3,7 +3,7 @@
 ## Requirements
 
 - Official Vita SDK installed
-- Unity installed (2018.2 is recommended)
+- Unity installed
 - Unity Playstation Vita Support for Editor installed (needs to match the version of your Unity Editor)
 - UnityTools from SilicaAndPina https://bitbucket.org/SilicaAndPina/unitytools/downloads/UnityTools.exe
 
