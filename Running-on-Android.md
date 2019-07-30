@@ -1,7 +1,5 @@
 
 <br>
-## Running on Android
-<br>
 
 ### Instructions
 
