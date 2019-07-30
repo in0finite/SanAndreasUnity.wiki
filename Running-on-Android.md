@@ -1,6 +1,19 @@
 
 <br>
 
+### Requirements
+
+- Android 4.1 or higher
+
+- 1 GB RAM
+
+- at least 1.5 GB storage space
+
+- minimum 800x480 resolution
+
+
+<br>
+
 ### Instructions
 
 - Download APK
