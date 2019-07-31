@@ -16,7 +16,7 @@
 
 ### Instructions
 
-- Download APK
+- [Download APK](https://github.com/GTA-ASM/SanAndreasUnity/releases/download/v3.1/SanAndreasUnity.apk)
 
 - Install APK - If the installation is blocked by Play Protect (it can happen on newer phones), then you will need to disable it before installing. This happens because Google blocks all applications that are not downloaded from Play Store. To disable Play Protect: open Play Store, click top left button, click Play Protect, click settings button (top right), uncheck options.
 
