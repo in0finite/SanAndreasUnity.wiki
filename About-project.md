@@ -17,10 +17,10 @@ No more reverse engineering, hooking executables, or stuff like that. Now, with 
 
 <br>
 
-It's cross platform. It can run anywhere. Now you can play GTA on PS Vita, Nintendo, in VR/AR. You could maybe even run it in WebGL.
+It's cross platform. It can run anywhere. Now you can play GTA in multiplayer on PS Vita, Nintendo, in VR/AR. You could maybe even run it in WebGL.
 
 
 <br>
 
-And it's not only about San Andreas. We may try to support other versions of GTA, like Vice City or Liberty City. Imagine that you can play any version of GTA on any device you like.
+And it's not only about San Andreas. We may try to support other versions of GTA, like Vice City or III. Imagine that you can play any version of GTA on any device you like.
 
