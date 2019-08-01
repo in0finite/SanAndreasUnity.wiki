@@ -17,7 +17,7 @@ No more reverse engineering, hooking executables, or stuff like that. Now, with 
 
 <br>
 
-It's cross platform. It can run anywhere. Now you can play GTA in multiplayer on PS Vita, Nintendo, in VR/AR. You could maybe even run it in WebGL.
+It's cross platform. With some performance improvements, it should be able to run anywhere. Now you can play GTA in multiplayer on PS Vita, Nintendo, in VR/AR. You could maybe even run it in WebGL.
 
 
 <br>
