@@ -7,7 +7,7 @@
 
 - Android 4.1 or higher
 
-- CPU: Snapdragon 820 or better
+- CPU: Snapdragon 600 or better
 
 - 1 GB RAM
 
