@@ -1,5 +1,7 @@
 <br>
 
+**Note: this document applies only to versions up to 3.1. Newer versions can work on case-sensitive filesystems.**
+
 The game is tested on Ubuntu 16.04 and 18.04.
 
 As on any other platform, the Windows version of GTA is used. This creates some problems, because filesystems on Windows are case-insensitive, and GTA data files reference each other with incorrect names (case does not match). To overcome this, you can place GTA installation in FAT filesystem, which is also case-insensitive.
