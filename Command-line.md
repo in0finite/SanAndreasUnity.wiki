@@ -1,6 +1,17 @@
 <br>
 
 
+### Configuration file
+
+Before running the application from command line, you need to create configuration file in the same folder where the executable file is located. The configuration file should be named `config.user.json`. This file should contain path to GTA installation. Here is an example of the file:
+
+```
+{
+  "game_dir": "/home/username/gtasa",
+}
+```
+
+
 ### Starting dedicated server from command line
 
 ```
