@@ -17,3 +17,13 @@
 ```
 
 `serverIp` is IP address of the server. `portNum` is port number of the server.
+
+### Skip texture loading
+
+When running in command line, it can be useful to skip loading textures. Textures are not visible when running in command line and they do not affect game logic. This can be done by adding parameter in `config.user.json`:
+```
+"dontLoadTextures": true,
+```
+This will result in lower memory usage and faster world loading.
+
+<br>
