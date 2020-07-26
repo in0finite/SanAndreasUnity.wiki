@@ -16,8 +16,6 @@
 - minimum 800x480 resolution
 
 
-<br>
-
 ### Instructions
 
 - [Download APK](https://github.com/GTA-ASM/SanAndreasUnity/releases/download/v3.3/SanAndreasUnity-3.3.apk)
@@ -28,8 +26,6 @@
 
 - Start the game
 
-
-<br>
 
 ### Tips
 
