@@ -39,14 +39,3 @@
 
 
 <br>
-
-### Notes
-
-Currently, the game is very demanding on Android. In the middle of Las Venturas, it runs at 20 FPS on an average phone. Even when draw distance and far clip plane are reduced, the FPS isn't much better. The cause of this is unknown, but it's probably related to unsupported texture format, or shaders. More profiling needs to be done. In Demo scene, the game runs at 50 FPS.
-
-On the other hand, even the cheapest tablets can run the game at 30 FPS in the middle of Las Venturas.
-
-Another strange thing is a huge FPS drop when camera is close to a vehicle.
-
-
-<br>
