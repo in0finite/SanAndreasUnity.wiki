@@ -9,7 +9,7 @@
 
 - CPU: Snapdragon 600 or better
 
-- 1 GB RAM
+- 1 GB of free RAM
 
 - at least 1.5 GB storage space
 
