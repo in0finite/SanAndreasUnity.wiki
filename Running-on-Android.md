@@ -27,11 +27,4 @@
 - Start the game
 
 
-### Tips
-
-- If your frame rate drops when close to a vehicle, then you can increase camera distance: Options => Camera => Camera distance from ped & Camera distance from vehicle. Set them to 15.
-
-- In case of low FPS in Main scene, try to decrease camera far clip plane (Options => Camera) and max draw distance (Options => World). Set them to 200.
-
-
 <br>
