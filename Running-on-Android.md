@@ -18,7 +18,7 @@
 
 ### Instructions
 
-- [Download APK](https://github.com/GTA-ASM/SanAndreasUnity/releases/download/v3.3/SanAndreasUnity-3.3.apk)
+- [Download APK](https://github.com/GTA-ASM/SanAndreasUnity/releases/download/v3.5/SanAndreasUnity-3.5.apk)
 
 - Install APK
 
