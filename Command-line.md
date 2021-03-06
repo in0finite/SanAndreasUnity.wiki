@@ -15,10 +15,10 @@ Before running the application from command line, you need to create configurati
 ### Starting dedicated server from command line
 
 ```
-./SanAndreasUnity.x86_64 -batchmode -nographics -startServer: -scene:Main -portNum:7777 -maxNumPlayers:40
+./SanAndreasUnity.x86_64 -batchmode -nographics -startServer: -scene:Main -portNum:7777 -maxNumPlayers:40 "-gameMode:Deathmatch Area 69"
 ```
 
-`scene` represents the scene to load. There are 2 scenes: Main and Demo. `portNum` is the port number that server will use. `maxNumPlayers` is the maximum number of players that can connect to the server.
+`scene` represents the scene to load. There are 2 scenes: Main and Demo. `portNum` is the port number that server will use. `maxNumPlayers` is the maximum number of players that can connect to the server. `gameMode` specifies the name of game mode to use.
 
 
 ### Starting client from command line
