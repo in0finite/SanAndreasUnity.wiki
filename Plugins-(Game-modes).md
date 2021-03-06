@@ -5,3 +5,5 @@ Plugins can register themselves as game modes, after which they will be availabl
 When server starts, the selected game mode will be activated.
 
 Plugins have full access to our C# API and to Unity API.
+
+For an example how to create game mode, see [Deathmatch game mode](https://github.com/GTA-ASM/DeathMatchGameMode).
